@@ -1,0 +1,16 @@
+[package]
+name = "obziv"
+version = "0.1.0"
+edition = "2021"
+authors = ["Obziv <dev@obziv.com>"]
+description = "Official Rust SDK for Obziv observability, distributed tracing, and AI monitoring"
+license = "MIT"
+homepage = "https://obziv.com"
+documentation = "https://docs.obziv.com/sdks/rust"
+repository = "https://github.com/INNOVION-LABS/obziv-sdk-rust"
+readme = "README.md"
+keywords = ["observability", "tracing", "telemetry", "apm", "obziv"]
+categories = ["development-tools::debugging", "web-programming"]
+
+[dependencies]
+ureq = { version = "2", default-features = false, features = ["tls"] }
