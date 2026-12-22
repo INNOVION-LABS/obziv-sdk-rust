@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none">
+  <g transform="translate(462, 41)">
+    <rect width="68" height="68" rx="17" fill="#D8CBB3"/>
+    <rect x="16" y="16" width="36" height="36" rx="11.5" stroke="#181816" stroke-width="6.8" fill="none"/>
+    <line x1="20.5" y1="47.5" x2="47.5" y2="20.5" stroke="#181816" stroke-width="6.0" stroke-linecap="butt"/>
+    <text x="88" y="51" fill="#A6977E" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.6">Obziv</text>
+  </g>
+</svg>
