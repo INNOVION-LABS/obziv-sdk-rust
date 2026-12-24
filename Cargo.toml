@@ -1,6 +1,6 @@
 [package]
 name = "obziv"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 authors = ["Obziv <dev@obziv.com>"]
 description = "Official Rust SDK for Obziv observability, distributed tracing, and AI monitoring"

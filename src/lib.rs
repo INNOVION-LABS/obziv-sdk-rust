@@ -9,7 +9,7 @@ use std::sync::{Arc, Mutex};
 use std::thread;
 use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 
-pub const VERSION: &str = "0.1.0";
+pub const VERSION: &str = "0.1.1";
 pub const DEFAULT_INGEST_URL: &str = "https://ingest.obziv.com";
 
 const MAX_BUFFERED_SPANS: usize = 5000;
